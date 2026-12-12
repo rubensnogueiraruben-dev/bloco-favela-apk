@@ -1,9 +1,10 @@
+
 {
   "name": "bloco-favela",
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "echo Build iniciado"
+    "build": "mkdir -p www && cp index.html www/index.html"
   },
   "dependencies": {
     "@capacitor/core": "^6.2.0",
